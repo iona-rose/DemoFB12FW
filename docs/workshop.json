@@ -1,0 +1,13 @@
+{
+    "author": "IonaRose",
+    "gameUrl": "https://raw.githubusercontent.com/iona-rose/DemoFB12FW/main/docs/fusionWorldGame.json",
+    "tags": "tcg,dragonball",
+    "langs": ["en"],
+    "useAiArts": false,
+    "screenshotUrls": [
+        "https://yourname.github.io/your-repo/screenshots/1.png",
+        "https://yourname.github.io/your-repo/screenshots/2.png"
+    ],
+    "descriptionUrl": "https://yourname.github.io/your-repo/description.md",
+    "updates": ["First release!"]
+}
