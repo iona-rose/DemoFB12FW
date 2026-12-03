@@ -2461,5 +2461,15 @@
         "cost": 2,
         "power": "",
         "traits": "Saiyan / Bardock's Crew"
-    }
+    },
+     {
+        "code": "FB12-001-AA",
+        "color": "Red",
+        "cardName": "FB12-001 Vegeta",
+        "type": "Leader",
+        "cost": "null",
+        "power": "15000",
+        "traits": "Saiyan",
+        "awakenedPower": "20000"
+    },
 ]
