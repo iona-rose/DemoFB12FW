@@ -40,7 +40,7 @@ const transformCardData = (items) => {
                     "name": name,
                     "type": item.card_type,
                     "cost": frontCost,
-                    "image": `https://nichobrando.github.io/Dragon-Ball-Fusion-Arena/${collectionName}/${item.card_number}.webp`,
+                    "image": `https://iona-rose.github.io/DemoFB12FW/${collectionName}/${item.card_number}.webp`,
                     "color": item.card_color,
                     "power": frontPower,
                     "combo": frontCombo,
@@ -62,7 +62,7 @@ const transformCardData = (items) => {
                 "name": `${item.card_number} ${item.card_back_name || ""}`,
                 "type": item.card_type,
                 "cost": null,
-                "image": `https://nichobrando.github.io/Dragon-Ball-Fusion-Arena/${collectionName}/${item.card_number}-b.webp`,
+                "image": `https://iona-rose.github.io/DemoFB12FW/${collectionName}/${item.card_number}-b.webp`,
                 "color": item.card_back_color,
                 "power": Number(item.card_back_power),
                 "combo": null,
@@ -91,7 +91,7 @@ const transformCardData = (items) => {
                         face: {
                             front: {
                                 ...curItem.face.front,
-                                image: `https://nichobrando.github.io/Dragon-Ball-Fusion-Arena/${collectionName}/${curVariant}.webp`
+                                image: `https://iona-rose.github.io/DemoFB12FW/${collectionName}/${curVariant}.webp`
                             }
                         },
                         variants: undefined
@@ -100,7 +100,7 @@ const transformCardData = (items) => {
                     if (data.type === 'Leader') {
                         data.face.back = {
                             ...curItem.face.back,
-                            image: `https://nichobrando.github.io/Dragon-Ball-Fusion-Arena/${collectionName}/${curVariant}-b.webp`
+                            image: `https://iona-rose.github.io/DemoFB12FW/${collectionName}/${curVariant}-b.webp`
                         }
                     }
 
